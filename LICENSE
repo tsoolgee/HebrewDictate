@@ -8,6 +8,10 @@ or any part of its code by anyone other than the original author (tsoolgee)
 must display a large, clear, and prominent credit reading
 "Based on software by tsoolgee — https://github.com/tsoolgee"
 in every window and screen of its user interface.
+Because this software's interface consists primarily of a persistent
+on-screen element (a floating button / icon / overlay) rather than
+conventional windows, the required credit must be displayed on, or
+immediately adjacent to, that persistent element at all times it is visible.
 This requirement does NOT apply to the original, official versions
 distributed by the author (tsoolgee), who is exempt from displaying it.
 
